@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather App - Home</title>
+<link rel="stylesheet"
+	href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+	<div class="container">
+		<h1>Simple Weather App</h1>
+		<p>Check the weather forecast for any place!</p>
+
+		<form id="weatherForm" action="MyServlet" method="post">
+			<div class="input-wrapper">
+				<input type="text" id="city" name="city" list="indian-cities"
+					placeholder="Enter Indian city (e.g. Delhi, Mumbai)">
+				<datalist id="indian-cities">
+					<option value="New Delhi">
+					<option value="Mumbai">
+					<option value="Bengaluru">
+					<option value="Hyderabad">
+					<option value="Chennai">
+					<option value="Kolkata">
+					<option value="Pune">
+					<option value="Ahmedabad">
+					<option value="Jaipur">
+					<option value="Lucknow">
+					<option value="Chandigarh">
+					<option value="Indore">
+					<option value="Bhopal">
+					<option value="Patna">
+					<option value="Kochi">
+				</datalist>
+				<button type="submit">
+					<i class="fas fa-search"></i> Get Weather
+				</button>
+				<p id="errorMsg"
+					style="color: red; padding: 6px 6px; display: none;">Please
+					enter the name of the place.</p>
+			</div>
+		</form>
+	</div>
+	<script src="script.js"></script>
+</body>
+</html>
